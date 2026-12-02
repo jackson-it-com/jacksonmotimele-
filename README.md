@@ -1,6 +1,6 @@
 # <h1 align="center">Hi, I'm Jackson Motimele </h1>
 
-<h3 align="center">IT Support & Software Developer | Java · SQL · Windows Support</h3>
+<h3 align="center"> CS Graduate | IT Support & Network Control | Java · SQL · Python | Azure & AI Security | Motse Innovation Centre
 
 <p align="center">
    Polokwane, Limpopo, South Africa &nbsp;•&nbsp; 🎓 National Diploma in Computer Science (TUT) &nbsp;•&nbsp; 💼 Open to IT support and junior developer roles
@@ -15,7 +15,12 @@
 
 ## 👨‍💻 About Me
 
-I am an IT-qualified support professional with a **National Diploma in Computer Science** and **11 months of hands-on experience** at the Department of Correctional Services. I troubleshoot desktops and workstations, repair and upgrade hardware, support Windows users and resolve issues through a helpdesk system. Alongside support work, I am building my skills as a developer with **Java**, **MySQL** and **Python**.
+I'm an IT-qualified support professional with a **National Diploma in Computer Science** and **11 months of hands-on experience** at the **Department of Correctional Services**. I troubleshoot desktops and workstations, repair and upgrade hardware, support Windows users and resolve issues through a helpdesk system.
+
+Alongside my support work, I'm growing as a developer, building projects in **Java**, **MySQL** and **Python**, and exploring **Microsoft Azure** and **AI security**.
+
+I can explain technical problems clearly to non-technical users, and I work well both independently and in a team.
+
 
 I can explain technical problems clearly to non-technical users, work independently or in a team, and I hold a valid **Code 10 driver's licence** and am willing to travel for on-site support.
 
@@ -78,8 +83,12 @@ I am building and publishing projects that use my skills. Check the **Repositori
 
 ---
 ---
+## 🎯 Currently
 
-##  Currently
+- 🎓 Enrolled in the **IT Advanced Skilling Programme** at Motse Innovation Centre
+- 📚 Deepening my skills in Azure, AI security and QA testing
+- 🔨 Building Java, SQL and Python projects (coming soon in my pinned repos)
+
 
 - 🔭 Building projects with Java and SQL databases
 - 📚 Improving my JavaScript and Python
