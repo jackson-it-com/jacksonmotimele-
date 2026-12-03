@@ -68,6 +68,9 @@ I can explain technical problems clearly to non-technical users, work independen
 - **National Diploma in Computer Science**: Tshwane University of Technology (2021 – 2025)
 - **Security and Connectivity Support**: certificate
 - **Ethical Hacking**: certificate
+- **Managing Perfomance in the public** certificate
+- **Ethics in the public Service** certificate
+- **Personal Skills Development Workshop** certificate 
 
 ---
 
